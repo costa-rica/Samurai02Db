@@ -1,0 +1,17 @@
+{
+  "name": "samurai01db",
+  "version": "1.0.0",
+  "description": "``` APP_NAME=Samurai01 JWT_SECRET=Samurai01_SECRET NAME_DB=samurai01.db PATH_DATABASE=/home/shared/databases/Samurai01/ ```",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "sequelize": "^6.37.7",
+    "sqlite3": "^5.1.7"
+  }
+}
